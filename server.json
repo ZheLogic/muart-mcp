@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.zhelogic/muart-mcp",
   "title": "Muart API MCP Server",
-  "description": "Unified MCP server for 25+ AI image, video, speech & music models (Kling 4.5, Seedance 2.6, Nano Banana 3, GPT Image 2.6, Seedream 5.5, Wan 3.0, ElevenLabs V4, Suno V6). Upfront millicredit quotes, non-expiring packs, $0 on failed runs.",
+  "description": "Unified MCP server for 25+ AI video, image, speech & music models with $0 on failed runs.",
   "websiteUrl": "https://muart.ai/guides/mcp-ai-media-server",
   "icons": [
     {
@@ -20,31 +20,6 @@
     "source": "github"
   },
   "version": "1.0.0",
-  "packages": [
-    {
-      "registryType": "npm",
-      "identifier": "muart-mcp",
-      "version": "1.0.0",
-      "transport": {
-        "type": "stdio"
-      },
-      "environmentVariables": [
-        {
-          "name": "MUART_API_KEY",
-          "description": "Scoped Muart API Bearer key created at https://muart.ai/keys (format: mu_<64 hex>). Optional for tool discovery, required for authenticated calls.",
-          "isRequired": false,
-          "isSecret": true
-        },
-        {
-          "name": "MUART_MCP_URL",
-          "description": "Optional override for the remote Streamable HTTP MCP endpoint.",
-          "default": "https://muart.ai/mcp",
-          "isRequired": false,
-          "isSecret": false
-        }
-      ]
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",
@@ -52,7 +27,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer token using your Muart API key (e.g. Bearer mu_...)",
+          "description": "Bearer token using your Muart API key from https://muart.ai/keys (e.g. Bearer mu_...)",
           "isRequired": true,
           "isSecret": true
         }
