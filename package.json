@@ -54,5 +54,5 @@
   "engines": {
     "node": ">=18.0.0"
   },
-  "mcpName": "io.github.zhelogic/muart-mcp"
+  "mcpName": "io.github.ZheLogic/muart-mcp"
 }

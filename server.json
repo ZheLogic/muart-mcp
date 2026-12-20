@@ -1,6 +1,6 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "io.github.zhelogic/muart-mcp",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ZheLogic/muart-mcp",
   "title": "Muart API MCP Server",
   "description": "Unified MCP server for 25+ AI video, image, speech & music models with $0 on failed runs.",
   "websiteUrl": "https://muart.ai/guides/mcp-ai-media-server",
