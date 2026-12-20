@@ -1,0 +1,58 @@
+{
+  "name": "muart-mcp",
+  "version": "1.0.0",
+  "description": "Official MCP server & stdio bridge for Muart API — 25+ AI image, video, speech & music models (Kling 4.5, Seedance 2.6, Nano Banana 3, GPT Image 2.6, Seedream 5.5, Wan 3.0, ElevenLabs V4, Suno V6) with one API key and $0 on failed runs.",
+  "type": "module",
+  "main": "./src/bridge.mjs",
+  "exports": {
+    ".": "./src/bridge.mjs"
+  },
+  "bin": {
+    "muart-mcp": "./bin/muart-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "server.json",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/muart-mcp.mjs",
+    "test": "node --test ./test/*.test.mjs",
+    "check:pack": "npm pack --dry-run"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "muart",
+    "muart-api",
+    "ai-video",
+    "ai-image",
+    "kling-4-5",
+    "seedance-2-6",
+    "nano-banana-3",
+    "gpt-image-2-6",
+    "seedream-5-5",
+    "wan-3-0",
+    "claude-code",
+    "cursor",
+    "claude-desktop"
+  ],
+  "author": "Muart API <support@muart.ai> (https://muart.ai)",
+  "license": "MIT",
+  "homepage": "https://muart.ai/guides/mcp-ai-media-server",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZheLogic/muart-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZheLogic/muart-mcp/issues",
+    "email": "support@muart.ai"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "mcpName": "io.github.zhelogic/muart-mcp"
+}

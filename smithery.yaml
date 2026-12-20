@@ -1,0 +1,23 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      muartApiKey:
+        type: string
+        title: Muart API Key
+        description: Scoped API key from https://muart.ai/keys (optional for discovery, required to run generations).
+      muartMcpUrl:
+        type: string
+        title: Muart MCP Endpoint
+        default: https://muart.ai/mcp
+        description: Remote Streamable HTTP MCP endpoint URL.
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["bin/muart-mcp.mjs"],
+      env: {
+        ...(config.muartApiKey ? { MUART_API_KEY: config.muartApiKey } : {}),
+        ...(config.muartMcpUrl ? { MUART_MCP_URL: config.muartMcpUrl } : {})
+      }
+    })
