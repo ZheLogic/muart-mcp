@@ -70,7 +70,7 @@ function printClientConfigs(url) {
       mcpServers: {
         muart: {
           command: 'npx',
-          args: ['-y', 'muart-mcp'],
+          args: ['-y', 'github:ZheLogic/muart-mcp'],
           env: {
             MUART_API_KEY: 'mu_your_api_key_here',
           },

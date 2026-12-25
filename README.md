@@ -7,7 +7,7 @@
 Official zero-dependency **Model Context Protocol (MCP)** server and `stdio` bridge for **[Muart API](https://muart.ai)** — generate images, videos, speech, and music across **25+ curated models** (including **Kling 4.5**, **Seedance 2.6**, **Nano Banana 3**, **GPT Image 2.6**, **Seedream 5.5**, **Wan 3.0**, **FLUX 2 Pro**, **ElevenLabs V4**, and **Suno V6**) using a single API key.
 
 - **Zero runtime dependencies** (Node.js `>= 18` native `fetch`).
-- **Dual transport**: connect directly over Streamable HTTP (`https://muart.ai/mcp`) **or** run locally via `npx -y muart-mcp` for stdio-only MCP clients (Claude Desktop, Cursor, Windsurf, Cline, VS Code).
+- **Dual transport**: connect directly over Streamable HTTP (`https://muart.ai/mcp`) **or** run locally via `npx -y github:ZheLogic/muart-mcp` for stdio-only MCP clients (Claude Desktop, Cursor, Windsurf, Cline, VS Code).
 - **Upfront millicredit pricing & `$0` on failed runs**: every failed upstream generation automatically refunds reserved credits.
 - **No subscriptions**: one-time credit packs starting at **$10** that never expire (`100 credits = $1`, with 2%–5% volume bonuses).
 
@@ -17,14 +17,14 @@ Official zero-dependency **Model Context Protocol (MCP)** server and `stdio` bri
 
 ### Option 1: One-Command `npx` (Stdio — Claude Desktop, Cursor, Windsurf, Cline)
 
-Create a scoped API key at [muart.ai/keys](https://muart.ai/keys) and add this to your MCP configuration:
+Create a scoped API key at [muart.ai/keys](https://muart.ai/keys) and add this to your MCP configuration. `npx` runs the bridge straight from this repository, so you need Node.js 18+ and git; it is not published on npm:
 
 ```json
 {
   "mcpServers": {
     "muart": {
       "command": "npx",
-      "args": ["-y", "muart-mcp"],
+      "args": ["-y", "github:ZheLogic/muart-mcp"],
       "env": {
         "MUART_API_KEY": "mu_your_api_key_here"
       }
@@ -60,7 +60,7 @@ claude mcp add --transport http muart https://muart.ai/mcp \
 ### Verify Connectivity at `$0` Cost
 
 ```bash
-npx -y muart-mcp --check
+npx -y github:ZheLogic/muart-mcp --check
 ```
 
 Runs `initialize` + `tools/list` (and `credits_get` if `MUART_API_KEY` is set) without creating any generation tasks.
